@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lily Singing Project is an interactive vocal-training game that teaches singing through lesson videos and a rhythm-based piano-roll practice system.">
+    <meta name="keywords" content="Lily Singing Project, vocal training, singing game, music app">
+    <title>Lily Singing Project</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            background-color: #6a1b9a;
+        }
+        .navbar-brand, .nav-link {
+            color: #fff !important;
+        }
+        .carousel-item {
+            height: 60vh;
+            background-color: #000;
+            color: #fff;
+            position: relative;
+        }
+        .carousel-caption {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+        }
+        .section-padding {
+            padding: 60px 0;
+        }
+        .app-showcase img {
+            width: 100%;
+            height: auto;
+        }
+        .app-showcase .col-md-3 {
+            padding: 15px;
+        }
+        .feature-card {
+            color: #fff;
+        }
+        .feature-card:nth-child(1) {
+            background-color: #8e24aa;
+        }
+        .feature-card:nth-child(2) {
+            background-color: #5e35b1;
+        }
+        .feature-card:nth-child(3) {
+            background-color: #3949ab;
+        }
+        .team-card {
+            background-color: #7b1fa2;
+            color: #fff;
+        }
+        footer {
+            background-color: #4a148c;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="navbar-brand" href="#">
+            <img src="images/sing.png" width="30" height="30" class="d-inline-block align-top" alt="">
+            Lily Singing Project
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#app-showcase">App Showcase</a></li>
+                <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#download">Download</a></li>
+                <li class="nav-item"><a class="nav-link" href="#our-team">Our Team</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Slider Section -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Interactive Vocal Training</h5>
+                    <p>Learn singing through engaging lesson videos and practice systems.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Voice Type Analysis</h5>
+                    <p>Analyze your voice type and adapt song playback to fit your range.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/background.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>AI Chat System</h5>
+                    <p>Track your progress and get singing-related advice from our AI chat system.</p>
+                </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding" style="background-color: #f3e5f5;">
+        <div class="container">
+            <h2 class="text-center">App Description</h2>
+            <p>This project is an interactive vocal-training game that teaches singing through lesson videos and a rhythm-based piano-roll practice system. It analyzes the player’s voice type using an in-game algorithm and adapts song playback by shifting pitch or semitones to fit the singer’s range. A song library allows players to perform various tracks using the same piano-roll mechanics. Progress is monitored by an integrated AI chat system that can discuss technique, track development, and answer singing-related questions.</p>
+        </div>
+    </section>
+
+    <!-- App Showcase Section -->
+    <section id="app-showcase" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">App Showcase</h2>
+            <div class="row">
+                <div class="col-md-3 app-showcase">
+                    <img src="images/app_images/sing1.png" alt="App Screenshot 1">
+                </div>
+                <div class="col-md-3 app-showcase">
+                    <img src="images/app_images/sing2.png" alt="App Screenshot 2">
+                </div>
+                <div class="col-md-3 app-showcase">
+                    <img src="images/app_images/sing3.png" alt="App Screenshot 3">
+                </div>
+                <div class="col-md-3 app-showcase">
+                    <img src="images/app_images/sing4.png" alt="App Screenshot 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Links Section -->
+    <section id="download" class="section-padding" style="background-color: #e1bee7;">
+        <div class="container">
+            <h2 class="text-center">Download Links</h2>
+            <div class="text-center">
+                <a href="https://lilyc0789.itch.io/lily-singing-project">
+                    <img src="images/app_logo/itch-io-logo.png" alt="Itch.io" style="width: 150px;">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-padding">
+        <div class="container">
+            <h2 class="text-center">Key Features</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card feature-card text-center">
+                        <div class="card-body">
+                            <i class="bi bi-music-note-list" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">Interactive Lessons</h5>
+                            <p class="card-text">Engage with lesson videos and practice systems to improve your singing skills.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card feature-card text-center">
+                        <div class="card-body">
+                            <i class="bi bi-graph-up" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">Voice Analysis</h5>
+                            <p class="card-text">Analyze your voice type and adapt song playback to fit your vocal range.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card feature-card text-center">
+                        <div class="card-body">
+                            <i class="bi bi-chat-dots" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">AI Chat System</h5>
+                            <p class="card-text">Get advice and track your progress with our integrated AI chat system.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="our-team" class="section-padding" style="background-color: #f3e5f5;">
+        <div class="container">
+            <h2 class="text-center">Our Team</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4">
+                    <div class="card team-card text-center">
+                        <img src="images/person1.png" class="card-img-top" alt="Team Member">
+                        <div class="card-body">
+                            <h5 class="card-title">Lily</h5>
+                            <p class="card-text">App Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> <a href="#" class="text-white">Lily Singing Project</a></p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+```
